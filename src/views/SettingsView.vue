@@ -117,7 +117,7 @@ async function importBackup(event: Event) {
     localStorage.clear()
 
     for (const [key, value] of validEntries) {
-      localStorage.setItem(key, value)
+      localStorage.setItem(key, String(value))
     }
 
     showMessage('Backup restaurado! A página será atualizada.')
